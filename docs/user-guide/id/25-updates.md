@@ -1,6 +1,6 @@
 ## Pembaruan, Shizuku, dan root {#updates}
 
-SandFly mengambil pembaruan dari build SandFly di sandfly.dev, atau dari rilis SandFly di GitHub jika sandfly.dev tidak dapat dijangkau. Setelan untuk pembaruan ada di **Update dan penginstalan**.
+SandFly mengambil pembaruan dari build SandFly di sandfly.dev, atau dari rilis SandFly di GitHub jika sandfly.dev tidak dapat dijangkau. Setelan untuk pembaruan ada di **Pembaruan dan penginstalan**.
 
 Beberapa fitur memerlukan izin yang hanya diberikan Android melalui adb (Android Debug Bridge). SandFly dapat memperolehnya melalui Shizuku, atau melalui root pada perangkat yang di-root. Setelan untuk root ada di **Shizuku dan root**.
 
@@ -11,13 +11,13 @@ SandFly diterbitkan dalam dua jenis build:
 - Rilis stabil, dinamai berdasarkan versi, seperti SandFly 0.6.0. Rilis ini tersedia di [halaman rilis SandFly](https://github.com/aaron-gh/SandFly/releases).
 - Build pengembangan, dibuat dari setiap perubahan pada SandFly. Build ini mendapatkan perubahan lebih cepat daripada rilis stabil, tetapi pengujiannya lebih sedikit.
 
-Setiap build memiliki nomor build yang meningkat di setiap perubahan. **Update dan penginstalan** > **Periksa pembaruan** menampilkan versi dan nomor build SandFly yang terinstal, seperti "Versi 0.6.1, build 1234".
+Setiap build memiliki nomor build yang meningkat di setiap perubahan. **Pembaruan dan penginstalan** > **Periksa pembaruan** menampilkan versi dan nomor build SandFly yang terinstal, seperti "Versi 0.6.1, build 1234".
 
-Secara default, SandFly hanya menawarkan rilis stabil. Untuk mendapatkan build pengembangan juga, aktifkan **Update dan penginstalan** > **Build pengembangan**. SandFly kemudian menawarkan build apa pun yang lebih baru, baik build pengembangan maupun rilis stabil, dan memeriksa pembaruan sekitar sekali setiap jam alih-alih sekali sehari.
+Secara default, SandFly hanya menawarkan rilis stabil. Untuk mendapatkan build pengembangan juga, aktifkan **Pembaruan dan penginstalan** > **Build pengembangan**. SandFly kemudian menawarkan build apa pun yang lebih baru, baik build pengembangan maupun rilis stabil, dan memeriksa pembaruan sekitar sekali setiap jam alih-alih sekali sehari.
 
 ### Memeriksa pembaruan {#updates-check}
 
-1. Buka **Update dan penginstalan**.
+1. Buka **Pembaruan dan penginstalan**.
 2. Pilih **Periksa pembaruan**.
 
 SandFly menampilkan "Memeriksa pembaruan", lalu salah satu dari berikut ini:
@@ -30,7 +30,7 @@ Saat build pengembangan baru sedang dipublikasikan, pemeriksaan menunggu dan men
 
 ### Pemeriksaan pembaruan otomatis {#updates-automatic}
 
-**Update dan penginstalan** > **Periksa pembaruan secara otomatis** aktif secara default. Saat SandFly menyala, SandFly memeriksa build baru 30 detik setelah dimulai, lalu sekali sehari, atau sekali setiap jam jika **Build pengembangan** aktif. Jika build baru tersedia, SandFly menampilkan notifikasi **Pembaruan SandFly tersedia** beserta daftar perubahannya. Setiap build diumumkan satu kali.
+**Pembaruan dan penginstalan** > **Periksa pembaruan secara otomatis** aktif secara default. Saat SandFly menyala, SandFly memeriksa build baru 30 detik setelah dimulai, lalu sekali sehari, atau sekali setiap jam jika **Build pengembangan** aktif. Jika build baru tersedia, SandFly menampilkan notifikasi **Pembaruan SandFly tersedia** beserta daftar perubahannya. Setiap build diumumkan satu kali.
 
 Notifikasi ini memerlukan izin notifikasi untuk SandFly. Jika notifikasi SandFly dimatikan, build baru diumumkan saat notifikasi diaktifkan kembali.
 
@@ -38,7 +38,7 @@ Agar hanya memeriksa secara manual dengan **Periksa pembaruan**, nonaktifkan **P
 
 ### Menginstal pembaruan secara otomatis {#updates-auto-install}
 
-**Update dan penginstalan** > **Instal pembaruan secara otomatis** mengunduh dan menginstal build baru tanpa notifikasi **Pembaruan SandFly tersedia**. Setelan ini nonaktif secara default. Saat SandFly menyala, SandFly memeriksa build baru paling sering sekali sejam, hanya saat perangkat diisi daya, tidak digunakan, layar mati, dan terhubung ke jaringan tanpa kuota seperti Wi-Fi. Build lalu diinstal selama layar tetap mati. **Build pengembangan** berlaku seperti pada pemeriksaan lainnya.
+**Pembaruan dan penginstalan** > **Instal pembaruan secara otomatis** mengunduh dan menginstal build baru tanpa notifikasi **Pembaruan SandFly tersedia**. Setelan ini nonaktif secara default. Saat SandFly menyala, SandFly memeriksa build baru paling sering sekali sejam, hanya saat perangkat diisi daya, tidak digunakan, layar mati, dan terhubung ke jaringan tanpa kuota seperti Wi-Fi. Build lalu diinstal selama layar tetap mati. **Build pengembangan** berlaku seperti pada pemeriksaan lainnya.
 
 Build hanya diinstal dengan cara ini jika Android menginstalnya tanpa dialog penginstalan: di Android 12 dan lebih baru setelah satu pembaruan SandFly pernah diinstal melalui SandFly, atau saat **Tampak terinstal dari Google Play** aktif dan Shizuku berjalan. Di luar kondisi tersebut, SandFly menampilkan notifikasi **Pembaruan SandFly tersedia**, seperti setelah pemeriksaan otomatis.
 
@@ -59,7 +59,7 @@ Di jam tangan, lihat [](#devices-watch-updates).
 
 ### Tampak terinstal dari Google Play {#updates-play-installer}
 
-Beberapa aplikasi, seperti sebagian aplikasi perbankan, menonaktifkan layanan aksesibilitas yang dicatat Android sebagai terinstal dari sumber selain Google Play. **Update dan penginstalan** > **Tampak terinstal dari Google Play** membuat Android mencatat Google Play sebagai penginstal SandFly, agar aplikasi tersebut tetap membiarkan SandFly aktif. Setelan ini nonaktif secara default dan memerlukan Shizuku atau root. Setelan ini aktif jika Android mencatat Google Play sebagai penginstal, seperti setelah penginstalan dari [sandfly.dev/install](https://sandfly.dev/install) dengan **Tampak terinstal dari Google Play** dipilih.
+Beberapa aplikasi, seperti sebagian aplikasi perbankan, menonaktifkan layanan aksesibilitas yang dicatat Android sebagai terinstal dari sumber selain Google Play. **Pembaruan dan penginstalan** > **Tampak terinstal dari Google Play** membuat Android mencatat Google Play sebagai penginstal SandFly, agar aplikasi tersebut tetap membiarkan SandFly aktif. Setelan ini nonaktif secara default dan memerlukan Shizuku atau root. Setelan ini aktif jika Android mencatat Google Play sebagai penginstal, seperti setelah penginstalan dari [sandfly.dev/install](https://sandfly.dev/install) dengan **Tampak terinstal dari Google Play** dipilih.
 
 Saat Anda mengaktifkan setelan ini, SandFly menginstal ulang APK SandFly melalui Shizuku dan menetapkan Google Play sebagai penginstal. SandFly dimulai ulang selama proses instalasi, sehingga ucapan berhenti sejenak. Aplikasi dan setelannya tetap sama. Hanya informasi penginstal yang dilaporkan ke aplikasi lain yang berubah. Namun, aplikasi tetap bisa mengetahui dengan cara lain bahwa SandFly tidak diinstal dari Google Play.
 
@@ -113,7 +113,7 @@ Tanpa Shizuku atau root, fitur berikut tidak tersedia atau bekerja secara terbat
 - Perintah **Mulai ulang ponsel** dan **Matikan ponsel**. Tanpa Shizuku atau root, perintah ini membuka menu daya. Lihat [](#commands-categories).
 - Mode sentuh pada kontrol jarak jauh SandFly Pro hanya mengirim sentuhan ke layar ponsel yang dikontrol, beserta seluruh audio dan mikrofonnya, jika Shizuku atau root tersedia di ponsel tersebut. Lihat [](#pro-remote).
 - Agen SandFly Pro hanya dapat mengetik di aplikasi tanpa kolom teks, dan menekan tombol selain Kembali, Layar utama, dan Enter, melalui Shizuku. Lihat [](#pro-agent-limits).
-- **Update dan penginstalan** > **Tampak terinstal dari Google Play**. Lihat [](#updates-play-installer).
+- **Pembaruan dan penginstalan** > **Tampak terinstal dari Google Play**. Lihat [](#updates-play-installer).
 - **Setelan developer** > **Kompilasi dengan profil ART**. Lihat [](#help-developer).
 
 Saat SandFly dimulai dengan Shizuku atau root diizinkan, SandFly memberi dirinya izin yang dibutuhkan fitur yang telah Anda aktifkan.

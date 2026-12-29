@@ -28,7 +28,7 @@ Untuk memberikan akses notifikasi, pilih **Aktifkan akses notifikasi** di layar 
 
 Anda juga dapat mengaktifkan atau menonaktifkan pembacaan notifikasi dengan:
 
-- Kartu setelan cepat **Pembacaan notifikasi**.
+- Ubin setelan cepat **Pembacaan notifikasi**.
 - Perintah **Pembacaan notifikasi aktif atau nonaktif**, yang dapat Anda tetapkan ke gerakan atau pintasan keyboard. SandFly mengucapkan "Pembacaan notifikasi diaktifkan" atau "Pembacaan notifikasi dinonaktifkan".
 - Aplikasi otomatisasi. Lihat [](#notifications-automation).
 
@@ -246,7 +246,7 @@ Pilih notifikasi untuk tindakan berikut. Tindakan ini ditampilkan dengan nama ap
 - **Jangan bacakan notifikasi seperti ini**: menambahkan ekspresi reguler yang cocok dengan notifikasi serupa ke **Jangan bacakan notifikasi yang berisi**.
 - **Salin**: menyalin judul dan teks notifikasi.
 
-Untuk membuka riwayat dari setelan cepat sistem, tambahkan kartu **Riwayat notifikasi**. Saat ponsel terkunci, kartu ini membuka riwayat setelah Anda membuka kunci.
+Untuk membuka riwayat dari setelan cepat sistem, tambahkan ubin **Riwayat notifikasi**. Saat ponsel terkunci, ubin ini membuka riwayat setelah Anda membuka kunci.
 
 ### Menguji setelan {#notifications-test}
 

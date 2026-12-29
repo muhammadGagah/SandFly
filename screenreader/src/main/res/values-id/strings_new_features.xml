@@ -50,14 +50,14 @@
     <string name="new_features_27_0_insertion_heading">Ucapkan posisi kursor</string>
     <string name="new_features_27_0_insertion">Dengarkan posisi kursor saat kolom teks mendapatkan fokus. Buka Setelan, Panjang respons, Ucapkan posisi kursor.</string>
     <string name="new_features_27_0_parakeet_heading">Parakeet</string>
-    <string name="new_features_27_0_parakeet">Pengenalan ucapan di ponsel untuk 25 bahasa Eropa. Buka Setelan, Mengetik, Dikte, Pengenalan ucapan, lalu download model di Model Parakeet. Fitur ini memerlukan ponsel ARM 64-bit dengan memori 6 GB atau lebih.</string>
+    <string name="new_features_27_0_parakeet">Pengenalan ucapan di ponsel untuk 25 bahasa Eropa. Buka Setelan, Mengetik, Dikte, Pengenalan ucapan, lalu unduh model di Model Parakeet. Fitur ini memerlukan ponsel ARM 64-bit dengan memori 6 GB atau lebih.</string>
     <string name="new_features_27_0_ocr_heading">Model pengenalan teks</string>
-    <string name="new_features_27_0_ocr">Pengenalan teks di ponsel membaca 33 bahasa tambahan, seperti Arab, Ibrani, Yunani, dan Thai, dengan model yang Anda download. Buka Setelan, Deskripsi gambar dan layar, Model pengenalan teks.</string>
+    <string name="new_features_27_0_ocr">Pengenalan teks di ponsel membaca 33 bahasa tambahan, seperti Arab, Ibrani, Yunani, dan Thai, dengan model yang Anda unduh. Buka Setelan, Deskripsi gambar dan layar, Model pengenalan teks.</string>
     <string name="new_features_27_0_new_items_heading">Baca item baru dalam daftar ini</string>
     <string name="new_features_27_0_new_items">Dengarkan item yang ditambahkan aplikasi ke daftar, seperti chat live stream. Pilih Baca item baru dalam daftar ini di Menu SandFly pada item dalam daftar tersebut.</string>
     <string name="new_features_27_0_subtitles_heading">Baca subtitel</string>
     <string name="new_features_27_0_subtitles">Dengarkan baris teks baru di bagian bawah layar, seperti subtitel video. Perintahnya ada di Setelan, Perintah, Deskripsi gambar dan layar.</string>
-    <string name="new_features_27_0_more_title">Tombol volume, makro, dan update</string>
+    <string name="new_features_27_0_more_title">Tombol volume, makro, dan pembaruan</string>
     <string name="new_features_27_0_volume_heading">Tombol volume</string>
     <string name="new_features_27_0_volume">Tekan kedua tombol volume bersamaan untuk menjalankan perintah, seperti Kunci atau buka kunci sentuhan, dan tetapkan perintah lain untuk tombol volume saat layar terkunci. Buka Setelan, Tombol volume.</string>
     <string name="new_features_27_0_folders_heading">Folder makro</string>
@@ -65,7 +65,7 @@
     <string name="new_features_27_0_menu_grid_heading">Menu sebagai kisi</string>
     <string name="new_features_27_0_menu_grid">Tampilkan Menu SandFly, menu kustom, dan makro sebagai kisi. Buka Setelan, Menu SandFly, Tampilkan sebagai.</string>
     <string name="new_features_27_0_updates_heading">Instal pembaruan secara otomatis</string>
-    <string name="new_features_27_0_updates">SandFly menginstal build baru saat perangkat sedang mengisi daya dan tidak digunakan, di jaringan yang tidak berbayar per pemakaian. Buka Setelan, Update dan penginstalan, Instal pembaruan secara otomatis. Di Android 12 dan yang lebih baru, build diinstal tanpa permintaan konfirmasi setelah SandFly menginstal salah satu update-nya sendiri.</string>
+    <string name="new_features_27_0_updates">SandFly menginstal build baru saat perangkat sedang mengisi daya dan tidak digunakan, di jaringan yang tidak berbayar per pemakaian. Buka Setelan, Pembaruan dan penginstalan, Instal pembaruan secara otomatis. Di Android 12 dan yang lebih baru, build diinstal tanpa permintaan konfirmasi setelah SandFly pernah menginstal pembaruannya sendiri.</string>
     <string name="new_features_27_0_f5_heading">Kirim kode lewat email</string>
     <string name="new_features_27_0_f5">Mengirim kode SandFly Pro yang dibeli dengan suatu alamat email ke alamat tersebut. Buka Setelan, SandFly Pro, Kirim kode lewat email, yang ditampilkan selama SandFly Pro tidak aktif.</string>
     <string name="new_features_27_0_f62_heading">Umumkan mode penjelajahan aktif atau nonaktif</string>
@@ -84,7 +84,7 @@
     <string name="new_features_27_0_f21_heading">Waktu sentuh lama</string>
     <string name="new_features_27_0_f21">Menetapkan berapa lama ketukan terakhir dari gerakan ketuk dan tahan, seperti ketuk dua kali lalu tahan, tetap menempel sebelum gerakan berjalan, dari 0,2 hingga 2 detik. Defaultnya, Default sistem, adalah penundaan sentuh lama Android. Tahanan dengan 2, 3, atau 4 jari berlangsung setidaknya 0,25, 0,35, atau 0,45 detik. Uji ketepatan gerakan menggunakan waktu yang sama. Buka Setelan, Gerakan, Waktu sentuh lama. Setelan ini tidak tersedia di jam tangan.</string>
     <string name="new_features_27_0_f22_heading">Ketukan satu jari terlama</string>
-    <string name="new_features_27_0_f22">Menetapkan berapa lama jari dapat tetap menempel pada setiap ketukan dari ketuk dua kali, ketuk tiga kali, atau ketuk dua kali lalu tahan dengan satu jari: Default sistem (default), 0,15, 0,2, atau 0,25 detik. Dengan waktu yang lebih lama, penjelajahan sentuh dengan jari yang diam dimulai setelah waktu tersebut, kecuali di keyboard. Uji ketepatan gerakan menyarankan setelan ini saat ketukan ditahan terlalu lama. Buka Setelan, Gerakan, Ketukan satu jari terlama.</string>
+    <string name="new_features_27_0_f22">Menetapkan berapa lama jari dapat tetap menempel pada setiap ketukan dari ketuk dua kali, ketuk tiga kali, atau ketuk dua kali lalu tahan dengan satu jari: Default sistem (default), 0,15, 0,2, atau 0,25 detik. Dengan waktu yang lebih lama, eksplorasi sentuhan dengan jari yang diam dimulai setelah waktu tersebut, kecuali di keyboard. Uji ketepatan gerakan menyarankan setelan ini saat ketukan ditahan terlalu lama. Buka Setelan, Gerakan, Ketukan satu jari terlama.</string>
     <string name="new_features_27_0_f23_heading">Ketuk dua kali lalu tahan</string>
     <string name="new_features_27_0_f23">Menetapkan fungsi ketuk dua kali lalu tahan dengan satu jari. Sentuh lama dan seret, default, menahan sentuhan pada item yang difokuskan selama jari tetap menempel. Perintah yang ditetapkan menjalankan perintah gerakan tersebut, secara default Sentuh lama. Buka Setelan, Gerakan, Ketuk dua kali lalu tahan. Setelan ini hanya ditampilkan selama SandFly mengenali gerakan, dan tidak ditampilkan di jam tangan atau TV.</string>
     <string name="new_features_27_0_f24_heading">Jalankan geser dan tahan setelah jari diangkat</string>
@@ -95,7 +95,7 @@
     <string name="new_features_27_0_f31">Jika Satu ketukan untuk mengaktifkan aktif, setelah geseran atau perintah memfokuskan suatu item, ketuk dua kali di mana saja di layar menjalankan perintah ketuk dua kali pada item tersebut, hingga Anda menyentuh suatu item. Berhenti menunggu ketuk dua kali setelah mengakhirinya 1, 2, 3, atau 5 detik setelah geseran; defaultnya adalah Nonaktif. Buka Setelan, Sentuhan, Ketuk dua kali setelah geseran. Secara default, setelan ini nonaktif, dan aktif saat Anda memilih Penundaan fokus yang lebih singkat dari 0,1 detik.</string>
     <string name="new_features_27_0_gesturetools_title">Alat gerakan dan kontrol pembacaan</string>
     <string name="new_features_27_0_f20_heading">Gunakan gerakan navigasi Android</string>
-    <string name="new_features_27_0_f20">Sentuhan yang dimulai di area navigasi gestur di tepi bawah, kiri, dan kanan layar diteruskan ke Android tanpa penjelajahan sentuh. Geser ke atas dari bawah untuk membuka Layar utama, geser ke atas dari bawah lalu tahan untuk Aplikasi terbaru, dan geser masuk dari tepi kiri atau kanan untuk Kembali. Setelan ini menonaktifkan dan menyembunyikan gerakan tepi dan gerakan sudut. Buka Setelan, Gerakan, Gunakan gerakan navigasi Android.</string>
+    <string name="new_features_27_0_f20">Sentuhan yang dimulai di area navigasi gerakan di tepi bawah, kiri, dan kanan layar diteruskan ke Android tanpa eksplorasi sentuhan. Geser ke atas dari bawah untuk membuka Layar utama, geser ke atas dari bawah lalu tahan untuk Aplikasi terbaru, dan geser masuk dari tepi kiri atau kanan untuk Kembali. Setelan ini menonaktifkan dan menyembunyikan gerakan tepi dan gerakan sudut. Buka Setelan, Gerakan, Gunakan gerakan navigasi Android.</string>
     <string name="new_features_27_0_f27_heading">Gerakan Tugas Cepat</string>
     <string name="new_features_27_0_f27">Pilih gerakan Tugas Cepat dan perintah masing-masing. Buka Setelan, Gerakan, Tugas Cepat. Gerakan apa pun dapat digunakan kecuali ketukan belakang, guncangan, dan gerakan sidik jari, termasuk geseran dua, tiga, dan empat jari. Tidak ada di Tugas Cepat menghapus gerakan dari Tugas Cepat, dan Tidak ditetapkan membuat gerakan tidak melakukan apa pun selama Tugas Cepat aktif. Reset Tugas Cepat memulihkan gerakan default.</string>
     <string name="new_features_27_0_f28_heading">Ekspor ke file dan Impor dari file</string>
@@ -119,7 +119,7 @@
     <string name="new_features_27_0_f48_heading">Fokuskan tombol tanpa label di dalam item</string>
     <string name="new_features_27_0_f48">Item yang dapat diklik tanpa label di dalam item lain, seperti gambar tanpa label di baris yang dapat diklik, mendapatkan fokusnya sendiri. Buka Setelan, Navigasi, Fokuskan tombol tanpa label di dalam item. Secara default, setelan ini nonaktif.</string>
     <string name="new_features_27_0_typing_title">Mengetik dan mengedit teks</string>
-    <string name="new_features_27_0_f83_heading">Metode pengetikan tanpa gerakan atau penjelajahan sentuh di keyboard</string>
+    <string name="new_features_27_0_f83_heading">Metode pengetikan tanpa gerakan atau eksplorasi sentuhan di keyboard</string>
     <string name="new_features_27_0_f83">Dua pilihan di Setelan, Mengetik, Metode pengetikan. Dengan Ketuk atau angkat jari di tombol apa saja untuk mengetiknya, tanpa gerakan di keyboard, SandFly langsung membacakan tombol di bawah jari Anda, tanpa Penundaan fokus pengetikan, dan mengangkat jari akan mengetik tombol tersebut; geseran dan ketuk dua kali yang dimulai di keyboard tidak melakukan apa pun. Fitur ini memerlukan Android 13 atau yang lebih baru.</string>
     <string name="new_features_27_0_f84_heading">Geser dari tombol ke tombol dengan setiap metode pengetikan</string>
     <string name="new_features_27_0_f84">Geseran berpindah di antara tombol keyboard di layar dengan setiap metode pengetikan, tidak hanya dengan Tahan jari untuk memilih tombol, lalu ketuk dua kali. Buka Setelan, Mengetik, Geser dari tombol ke tombol dengan setiap metode pengetikan. Secara default, setelan ini nonaktif.</string>
@@ -194,8 +194,8 @@
     <string name="new_features_27_0_f57">Nama jendela tidak diucapkan jika jendela berasal dari aplikasi yang sama dengan nama jendela sebelumnya. Buka Setelan, Panjang respons, Nama jendela hanya saat aplikasi berganti. Secara default, setelan ini nonaktif.</string>
     <string name="new_features_27_0_f79_heading">Output dengan perangkat ini</string>
     <string name="new_features_27_0_f79">Menetapkan tempat ucapan dan suara diputar selama perangkat di Ubah output dengan perangkat ini terhubung: Speaker ponsel (default), Headphone berkabel, atau output lain yang terhubung. Ubah output dengan perangkat ini menggantikan Speaker ponsel dengan perangkat ini. Buka Setelan, Output audio.</string>
-    <string name="new_features_27_0_f80_heading">Suara Lanjutkan dari ujung lain</string>
-    <string name="new_features_27_0_f80">Diputar saat perpindahan berlanjut dari item terakhir ke item pertama atau dari item pertama ke item terakhir, jika Lanjutkan dari ujung lain aktif. Suara ini ada di Setelan, Suara dan getaran, Suara dan getaran satu per satu, Lanjutkan dari ujung lain.</string>
+    <string name="new_features_27_0_f80_heading">Suara Kembali ke awal</string>
+    <string name="new_features_27_0_f80">Diputar saat perpindahan berlanjut dari item terakhir ke item pertama atau dari item pertama ke item terakhir, jika Kembali ke awal aktif. Suara ini ada di Setelan, Suara dan getaran, Suara dan getaran satu per satu, Kembali ke awal.</string>
     <string name="new_features_27_0_f81_heading">Suara tema untuk lebih banyak peristiwa</string>
     <string name="new_features_27_0_f81" formatted="false">Tema suara dapat memberi suara pada 39 peristiwa lain yang tidak memiliki suara SandFly: karakter yang diketik, huruf kapital, spasi, baris baru, karakter sandi, dan penghapusan; Potong, Salin, Tempel, dan teks yang dihapus; berpindah per karakter, kata, baris, dan paragraf; fokus pada judul, teks tebal dan miring, item nonaktif, status dicentang dan tombol, serta item pertama dan terakhir daftar; dialog dan pop-up terbuka, pop-up tertutup, item diluaskan dan diciutkan, serta progres mencapai 100%; SandFly, ucapan, sentuhan langsung, dan terjemahan otomatis diaktifkan dan dinonaktifkan, serta ucapan yang diterjemahkan.</string>
     <string name="new_features_27_0_f82_heading">Klik kuat</string>
@@ -265,8 +265,8 @@
     <string name="new_features_27_0_f132">Suara pengumuman penelepon menetapkan suara yang mengucapkan penelepon: suara SandFly (default) atau profil suara. Setelan ini berlaku untuk pengumuman pertama, pengulangan, dan Ucapkan penelepon. Saluran audio penelepon menetapkan volume yang digunakan untuk mengucapkan penelepon: Sama dengan saluran audio SandFly (default), Volume aksesibilitas, Volume media, atau Volume dering. Dengan Volume dering, penelepon diucapkan sekeras nada dering.</string>
     <string name="new_features_27_0_f133_heading">Saluran audio notifikasi</string>
     <string name="new_features_27_0_f133">Menetapkan volume yang digunakan untuk membacakan notifikasi: Sama dengan saluran audio SandFly (default), Volume aksesibilitas, Volume media, Volume notifikasi, Volume dering, Volume alarm, atau Volume panggilan, speaker telinga. Ringkasan, serta waktu dan tingkat baterai yang diucapkan dengan suara notifikasi, menggunakan volume yang sama. Dengan volume lain, ucapan notifikasi diputar di perangkat yang digunakan Android untuk volume tersebut dan tidak mengecilkan audio lain.</string>
-    <string name="new_features_27_0_f134_heading">Kartu Riwayat notifikasi</string>
-    <string name="new_features_27_0_f134">Kartu setelan cepat yang membuka Setelan, Notifikasi, Riwayat notifikasi. Selama ponsel terkunci, riwayat terbuka setelah Anda membuka kunci.</string>
+    <string name="new_features_27_0_f134_heading">Ubin Riwayat notifikasi</string>
+    <string name="new_features_27_0_f134">Ubin setelan cepat yang membuka Setelan, Notifikasi, Riwayat notifikasi. Selama ponsel terkunci, riwayat terbuka setelah Anda membuka kunci.</string>
     <string name="new_features_27_0_f135_heading">Bacakan notifikasi layar kunci saat layar menyala</string>
     <string name="new_features_27_0_f135">Membacakan notifikasi yang ditampilkan layar kunci, satu kali, saat layar menyala selama ponsel terkunci. Buka Setelan, Notifikasi, Ringkasan dan waktu. Secara default, setelan ini nonaktif dan memerlukan akses notifikasi.</string>
     <string name="new_features_27_0_f136_heading">Jam tenang untuk pengumuman waktu</string>
@@ -334,5 +334,5 @@
     <string name="new_features_27_0_f157_heading">Bagikan log</string>
     <string name="new_features_27_0_f157">Membagikan log SandFly sebagai file teks ke aplikasi lain. Buka Setelan, Bantuan &amp; masukan, Bagikan log.</string>
     <string name="new_features_27_0_f159_heading">Kompilasi dengan profil ART</string>
-    <string name="new_features_27_0_f159">Dengan Shizuku atau root, SandFly mengompilasi dirinya sendiri dengan profil Android Runtime-nya satu kali setelah setiap update, agar berjalan lebih cepat. Untuk menjalankannya secara manual, buka Setelan, Setelan developer, Kompilasi dengan profil ART, yang hanya ditampilkan dengan Shizuku atau root.</string>
+    <string name="new_features_27_0_f159">Dengan Shizuku atau root, SandFly mengompilasi dirinya sendiri dengan profil Android Runtime-nya satu kali setelah setiap pembaruan, agar berjalan lebih cepat. Untuk menjalankannya secara manual, buka Setelan, Setelan developer, Kompilasi dengan profil ART, yang hanya ditampilkan dengan Shizuku atau root.</string>
 </resources>

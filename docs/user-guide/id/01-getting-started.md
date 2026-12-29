@@ -142,7 +142,7 @@ Untuk membuka setelan SandFly, lakukan salah satu langkah berikut:
 - Pilih **Setelan SandFly** di menu SandFly.
 - Di setelan Android, buka **Aksesibilitas** > **SandFly** > **Setelan**.
 
-Layar setelan utama mencantumkan layar setelan berikut: Ucapan, Panjang respons, Suara dan getaran, Output audio, Sentuhan, Gerakan, Pintasan keyboard, Tombol volume, Perintah, Kontrol pembacaan, Menu SandFly, Menu kustom, Makro, Perintah suara, Navigasi, Mengetik, Braille, Tampilan, Notifikasi, Terjemahan, Deskripsi gambar dan layar, Layanan AI, SandFly Pro, Remote control, NVDA Remote, Skrip, Label khusus, Penanda tempat, Kisi layar, Setelan cepat, Aplikasi terbaru, Jeda dan nonaktifkan, Profil setelan, Cadangkan dan pulihkan, Update dan penginstalan, Shizuku dan root, Bantuan & masukan, dan Setelan developer. Beberapa layar tidak ditampilkan di jam tangan dan TV, atau di perangkat tanpa perangkat keras yang diperlukan suatu fitur.
+Layar setelan utama mencantumkan layar setelan berikut: Ucapan, Panjang respons, Suara dan getaran, Output audio, Sentuhan, Gerakan, Pintasan keyboard, Tombol volume, Perintah, Kontrol pembacaan, Menu SandFly, Menu kustom, Makro, Perintah suara, Navigasi, Mengetik, Braille, Tampilan, Notifikasi, Terjemahan, Deskripsi gambar dan layar, Layanan AI, SandFly Pro, Remote control, NVDA Remote, Skrip, Label khusus, Penanda tempat, Kisi layar, Setelan cepat, Aplikasi terbaru, Jeda dan nonaktifkan, Profil setelan, Cadangkan dan pulihkan, Pembaruan dan penginstalan, Shizuku dan root, Bantuan & masukan, dan Setelan developer. Beberapa layar tidak ditampilkan di jam tangan dan TV, atau di perangkat tanpa perangkat keras yang diperlukan suatu fitur.
 
 **Setelan aksesibilitas Android**, setelah **Shizuku dan root**, membuka **Aksesibilitas** di setelan Android. Kembali akan membawa Anda ke setelan SandFly.
 
@@ -174,7 +174,7 @@ SandFly menggantikan Backtalk Aaron, yang tidak lagi menerima pembaruan. Build t
 3. Aktifkan SandFly. SandFly menyalin setelan dan label khusus dari Backtalk Aaron, lalu Backtalk Aaron nonaktif secara otomatis.
 4. Ketuk notifikasi **Setelan disalin dari Backtalk Aaron** untuk menghapus instalan Backtalk Aaron.
 
-SandFly menerima rilis stabil. Untuk mendapatkan build pengembangan juga, aktifkan **Update dan penginstalan** > **Build pengembangan**. Lihat [](#updates-channels).
+SandFly menerima rilis stabil. Untuk mendapatkan build pengembangan juga, aktifkan **Pembaruan dan penginstalan** > **Build pengembangan**. Lihat [](#updates-channels).
 
 Model AI di perangkat tidak ikut disalin. Unduh kembali model tersebut di SandFly. Lihat [](#descriptions). Jika Anda menggunakan keyboard braille, aktifkan kembali keyboard braille untuk SandFly. Lihat [](#braille).
 

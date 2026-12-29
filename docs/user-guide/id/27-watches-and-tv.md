@@ -101,4 +101,4 @@ Di TV:
 - Fitur menjeda SandFly tidak tersedia, dan **Lanjutkan SandFly** tidak ditampilkan. Lihat [](#pause).
 - **Bantuan & masukan** > **Tutorial SandFly** membuka tutorial TV jika TV memilikinya. Di TV tanpa tutorial, item ini bernama **Bantuan**.
 - **Fitur-fitur baru di SandFly** tidak ditampilkan.
-- TV sering kali tidak menampilkan notifikasi, sehingga notifikasi pembaruan mungkin tidak muncul. Untuk memperbarui, buka **Update dan penginstalan** > **Periksa pembaruan**. Lihat [](#updates-check).
+- TV sering kali tidak menampilkan notifikasi, sehingga notifikasi pembaruan mungkin tidak muncul. Untuk memperbarui, buka **Pembaruan dan penginstalan** > **Periksa pembaruan**. Lihat [](#updates-check).

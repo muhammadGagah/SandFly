@@ -49,7 +49,7 @@
     <string name="title_pref_speech_stream_control">Saluran audio SandFly</string>
     <string name="title_pref_touch">Sentuhan</string>
     <string name="title_pref_typing">Mengetik</string>
-    <string name="title_pref_updates">Update dan penginstalan</string>
+    <string name="title_pref_updates">Pembaruan dan penginstalan</string>
     <string name="title_pref_volume_keys">Tombol volume</string>
     <string name="typing_category_other_input">Cara lain untuk mengetik</string>
     <string name="verbosity_category_announcements">Pengumuman</string>

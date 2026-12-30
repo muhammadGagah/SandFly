@@ -1,6 +1,6 @@
 ## Tampilan, aplikasi terbaru, dan setelan cepat {#display}
 
-**Tampilan** di setelan SandFly mengatur indikator fokus, animasi layar, dan wallpaper SandFly. Bab ini juga membahas cara menyembunyikan layar, kecerahan layar, daftar aplikasi terbaru SandFly (**Aplikasi terbaru**), layar terpisah, dan panel setelan cepat SandFly (**Setelan cepat**).
+**Tampilan** di setelan SandFly mengatur indikator fokus, animasi layar, kecerahan layar selama SandFly nonaktif, dan wallpaper SandFly. Bab ini juga membahas cara menyembunyikan layar, kecerahan layar, daftar aplikasi terbaru SandFly (**Aplikasi terbaru**), layar terpisah, dan panel setelan cepat SandFly (**Setelan cepat**).
 
 ### Mengubah indikator fokus {#display-focus-indicator}
 
@@ -54,7 +54,9 @@ Kontrol pembacaan **Kecerahan** mengubah kecerahan layar sistem, bahkan saat lay
 1. Geser ke atas atau ke bawah untuk memilih kontrol pembacaan hingga SandFly mengucapkan "Kecerahan". Lihat [](#reading).
 2. Geser ke atas untuk membuat layar lebih terang, atau geser ke bawah untuk membuatnya lebih redup.
 
-Setiap langkah mengubah kecerahan sebesar 10 persen dari penggeser kecerahan sistem, dan SandFly menyebutkan tingkat yang baru, misalnya "Kecerahan 40 persen." SandFly memerlukan izin **Ubah setelan sistem** untuk mengubah kecerahan, Pada kali pertama, SandFly membuka layar Android tempat Anda memberi izin tersebut. Saat kecerahan adaptif aktif, SandFly mengucapkan "Nonaktifkan kecerahan adaptif untuk mengubah kecerahan."
+Setiap langkah mengubah kecerahan sebesar 10 persen dari penggeser kecerahan sistem, dan SandFly menyebutkan tingkat yang baru, misalnya "Kecerahan 40 persen." SandFly memerlukan izin **Ubah setelan sistem** untuk mengubah kecerahan. Pada kali pertama, SandFly membuka layar Android tempat Anda memberi izin tersebut. Saat kecerahan adaptif aktif, SandFly mengucapkan "Nonaktifkan kecerahan adaptif untuk mengubah kecerahan."
+
+Jika kecerahan di bawah 10 persen, SandFly menaikkannya saat Anda menonaktifkan atau menjeda SandFly agar layar dapat dilihat, lalu mengembalikannya saat SandFly berjalan lagi. Kecerahan dinaikkan ke tingkat sebelum terakhir kali diturunkan oleh kontrol pembacaan **Kecerahan** atau penggeser kecerahan di setelan cepat SandFly. Jika tidak ada, tingkatnya adalah setengah dari penggeser kecerahan sistem. Jika Anda mengubah kecerahan selama SandFly nonaktif, SandFly membiarkan tingkat pilihan Anda. Agar kecerahan tidak berubah, nonaktifkan **Tampilan** > **Naikkan kecerahan saat SandFly nonaktif atau dijeda**. Aktif secara default. Tidak ada yang berubah selama kecerahan adaptif aktif, atau tanpa izin **Ubah setelan sistem**.
 
 ### Menggunakan SandFly sebagai wallpaper {#display-wallpaper}
 

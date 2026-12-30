@@ -34,6 +34,8 @@ Layar **Makro** memiliki:
 
 Daftar makro suatu aplikasi memiliki **Tambahkan makro**, **Tambahkan folder**, **Ekspor ke file**, folder makro aplikasi, dan makro aplikasi di luar folder.
 
+Setiap makro dalam daftar memiliki tindakan aksesibilitas **Pindahkan ke atas**, **Pindahkan ke bawah**, **Pindahkan ke paling atas**, **Pindahkan ke paling bawah**, dan **Pindahkan sebelum…**, yang memindahkannya di daftar itu. **Pindahkan sebelum…** mencantumkan makro lain dalam daftar dan menempatkan makro tepat sebelum makro pilihan Anda. Makro yang dipindahkan berada tepat sebelum atau setelah makro yang dilewatinya, juga di menu **Tindakan**, menu foldernya, dan kategori **Makro** pada **Perintah**.
+
 Makro juga disimpan dalam cadangan setelan. Lihat [](#profiles).
 
 #### Folder {#macros-folders}

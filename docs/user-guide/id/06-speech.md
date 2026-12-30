@@ -258,16 +258,20 @@ Untuk menambahkan entri:
 1. Buka **Ucapan** > **Kamus ucapan**.
 2. Pilih **Tambahkan pengganti**.
 3. Di **Teks**, masukkan teks yang ingin dicari. Di **Ucapkan sebagai**, masukkan teks penggantinya. Kosongkan **Ucapkan sebagai** untuk menghilangkan teks tersebut dari ucapan.
-4. Untuk menggunakan entri di satu aplikasi saja, pilih **Semua aplikasi** di bawah **Aplikasi**, lalu pilih aplikasi.
-5. Di **Mesin text-to-speech**, pilih **Semua mesin**, atau mesin yang dituju entri tersebut.
+4. Untuk menggunakan entri di satu aplikasi saja, pilih **Aplikasi: Semua aplikasi**, lalu pilih aplikasinya.
+5. Di **Mesin text-to-speech: Semua mesin**, pilih **Semua mesin**, atau mesin yang dituju entri tersebut.
 6. Pilih **Hanya kata utuh** (aktif secara default) agar hanya cocok dengan kata utuh, dan **Ekspresi reguler** untuk mencocokkan ekspresi reguler. Lihat [](#speech-regular-expressions).
 7. Pilih **Oke**.
 
 Layar ini mencantumkan **Semua aplikasi**, lalu setiap aplikasi yang memiliki entri, menurut nama, beserta jumlah entrinya. Pilih salah satu untuk membuka entrinya. **Tambahkan pengganti** di layar entri menambahkan entri untuk aplikasi tersebut atau untuk **Semua aplikasi**.
 
+**Semua aplikasi** dan setiap aplikasi memiliki tindakan aksesibilitas **Hapus**, yang menghapus semua entrinya setelah meminta konfirmasi, dan **Ekspor ke file**, yang hanya menyimpan entrinya. **Semua aplikasi** juga memiliki **Impor dari file**. Setelah **Hapus** pada sebuah aplikasi, fokus berpindah ke aplikasi berikutnya, atau ke aplikasi sebelumnya jika yang dihapus adalah yang terakhir.
+
 Pilih sebuah entri untuk **Edit**, **Pilih aplikasi**, dan **Hapus**. **Pilih aplikasi** membatasi entri ke satu aplikasi, atau **Semua aplikasi**. Entri untuk satu aplikasi berlaku saat jendela aplikasi tersebut adalah jendela terakhir yang ditampilkan. Entri diterapkan sesuai urutan penambahannya, apa pun aplikasinya.
 
 Entri khusus satu mesin text-to-speech hanya berlaku pada teks yang diucapkan mesin tersebut, baik sebagai mesin SandFly, sebagai mesin pengganti saat mesin lain gagal, maupun sebagai mesin profil suara yang mengucapkan teks itu, seperti profil yang dipilih di **Suara untuk respons perintah dan pengeditan teks**, **Suara emoji**, atau **Suara menurut bahasa**. Pada mesin tersebut, entri ini menggantikan entri **Semua mesin** yang mencari teks yang sama. Entri khusus mesin diterapkan setelah entri semua mesin.
+
+**Abaikan diakritik dan bentuk huruf Arab**, nonaktif secara default, membuat entri tanpa **Ekspresi reguler** cocok dengan teks Arab tanpa memperhitungkan diakritik (tasykil) dan tatwil, dengan أ, إ, آ, dan ٱ dianggap sebagai ا, serta ى sebagai ي. Dengan begitu, satu entri mencakup semua cara penulisan sebuah kata, seperti أحمد, احمد, dan أَحْمَد. Diakritik pada huruf terakhir teks yang cocok ikut diganti; teks di sekitarnya mempertahankan diakritiknya. Setelan ini ada di layar **Kamus ucapan** saat SandFly atau perangkat menggunakan bahasa Arab, atau saat sebuah entri memuat teks Arab.
 
 **Impor dari file** dan **Ekspor ke file** memuat dan menyimpan entri sebagai file, beserta aplikasi dan mesin text-to-speech setiap entri. Lihat [](#api-item-files).
 
@@ -347,7 +351,7 @@ Grup **Menghentikan ucapan** mengatur hal yang menghentikan ucapan:
 - **Hentikan ucapan saat mengetik**: kapan karakter yang diketik pada keyboard fisik menghentikan ucapan. **Selalu** (default), **Di kolom teks**, atau **Pada gema keyboard**, yaitu hanya saat gema keyboard mengucapkan karakter tersebut atau kata yang diakhirinya. Tidak tersedia di jam tangan.
 - **Hentikan ucapan saat menekan Enter**: menekan Enter pada keyboard fisik menghentikan ucapan. Aktif secara default. Tidak tersedia di jam tangan.
 - **Tutupi sensor jarak untuk menghentikan ucapan**: menutupi sensor jarak akan menghentikan ucapan. Nonaktif secara default. Tidak ditampilkan di TV atau perangkat tanpa sensor jarak.
-- **Senyap saat merekam**: saat sebuah aplikasi merekam tanpa headphone terhubung, SandFly hanya berbicara dalam 2 detik setelah sentuhan, gerakan, penekanan tombol, atau input braille, dan diam untuk ucapan lain seperti notifikasi agar tidak ikut terekam. Nonaktif secara default.
+- **Senyap saat merekam**: saat sebuah aplikasi merekam tanpa headphone terhubung, SandFly hanya berbicara dalam 2 detik setelah sentuhan, gerakan, penekanan tombol, atau input braille, dan tidak memutar ucapan lain, seperti notifikasi, maupun suaranya agar tidak ikut terekam. Getaran tetap diputar. Nonaktif secara default.
 
 Pada keyboard fisik, setiap tombol kecuali tombol pengubah, tombol pengunci (lock), dan tombol volume akan menghentikan ucapan, demikian juga semua pintasan dengan Ctrl, Alt, atau Meta. Karakter yang diketik dan tombol Enter mengikuti setelan di atas. Spasi di luar kolom teks selalu menghentikan ucapan.
 
@@ -355,7 +359,7 @@ Saat aplikasi lain merekam dari mikrofon dan selama panggilan berlangsung, SandF
 
 Tanpa headphone, SandFly berhenti berbicara setelah sebuah aplikasi merekam input suara selama setengah detik, seperti saat dikte atau memakai asisten suara.
 
-Tanpa headphone, saat sebuah aplikasi mulai merekam ketika Anda menahan tombol dengan ketuk dua kali lalu tahan, seperti tombol pesan suara di WhatsApp, SandFly berhenti berbicara dan tetap diam sampai Anda kembali menyentuh layar, membuat gerakan, atau menekan tombol, apa pun setelan **Senyap saat merekam**. Mengangkat jari dari tombol, yang mengunci perekaman di WhatsApp, tidak dihitung.
+Tanpa headphone, saat sebuah aplikasi mulai merekam ketika Anda menahan tombol dengan ketuk dua kali lalu tahan, seperti tombol pesan suara di WhatsApp, SandFly berhenti berbicara dan tetap diam, tanpa memutar suara untuk ucapan yang dilewatkan, sampai Anda kembali menyentuh layar, membuat gerakan, atau menekan tombol, apa pun setelan **Senyap saat merekam**. Mengangkat jari dari tombol, yang mengunci perekaman di WhatsApp, tidak dihitung.
 
 Layar tidak mati karena waktu tunggu selama SandFly berbicara, dan hitungan waktu tunggu layar dimulai ulang saat ucapan selesai. Di layar kunci, hanya ucapan item yang difokuskan dan deskripsi gambar yang membuat layar tetap menyala, sedangkan pembacaan notifikasi tidak pernah. Mematikan layar, dengan tombol daya atau karena waktu tunggu habis, akan menghentikan ucapan.
 

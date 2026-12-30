@@ -64,6 +64,7 @@
   <string name="pref_speak_roles_title">Ucapkan jenis item</string>
   <string name="pref_speak_roles_summary">Seperti tombol atau kotak centang</string>
   <string name="title_pref_speak_element_ids">Ucapkan ID item</string>
+    <string name="title_pref_dialpad_digits_only">Ucapkan hanya angka pada tombol telepon</string>
   <string name="summary_pref_speak_element_ids">Mengucapkan ID tombol yang tidak memiliki label</string>
   <string name="pref_allow_frequent_content_change_announcement_title">Ucapkan semua perkembangan proses</string>
   <string name="summary_pref_allow_frequent_content_change_announcement">Mencakup perkembangan saat mengunduh, saat mengikuti petunjuk arah mengemudi, dan lainnya. Jika dinonaktifkan, Anda tetap mendapatkan perkembangan, tetapi lebih jarang.</string>
@@ -293,6 +294,8 @@
   <string name="title_pref_vibration">Respons getar</string>
   <string name="title_pref_soundback">Respons suara</string>
   <string name="title_pref_use_audio_focus">Pengecilan volume audio</string>
+    <string name="title_pref_audio_ducking_level">Tingkat pengecilan volume audio</string>
+    <string name="value_audio_ducking_level_media_volume">Volume media <xliff:g id="percent" example="20%">%1$s</xliff:g></string>
   <string name="title_pref_soundback_volume">Volume respons suara</string>
   <string name="title_pref_category_developer_settings">Setelan developer</string>
   <string name="title_activity_dump_a11y_event">Pilih peristiwa untuk dicatat dalam log</string>
@@ -414,6 +417,8 @@
   <string name="shortcut_all_apps">Semua aplikasi</string>
   <string name="shortcut_braille_keyboard">Ganti ke keyboard braille</string>
   <string name="shortcut_braille_display_settings">Buka setelan penampil braille</string>
+    <string name="shortcut_braille_notes">Buka catatan braille</string>
+    <string name="title_pref_braille_notes">Catatan braille</string>
   <string name="shortcut_tutorial">Buka tutorial</string>
   <string name="shortcut_control_speak_time">Ucapkan waktu atau jangan ucapkan waktu</string>
   <string name="shortcut_enable_speak_time">Ucapkan waktu</string>
@@ -787,6 +792,7 @@
   <string name="title_pref_selector_adjustable_widget_number_picker">Sesuaikan nilai</string>
   <string name="title_pref_selector_actions">Tindakan</string>
   <string name="title_pref_cache_keyboard_keys">Bacakan tombol keyboard lebih cepat</string>
+    <string name="title_pref_keyboard_typing_sounds">Suara pengetikan</string>
   <string name="title_pref_sound_and_vibration">Suara dan getaran</string>
   <string name="title_pref_sound">Suara</string>
   <string name="template_text_copied">disalin, <xliff:g id="text">%1$s</xliff:g></string>
@@ -1372,7 +1378,7 @@
     <string name="battery_optimization_notification_title">Pengoptimalan baterai dapat menghentikan SandFly</string>
     <string name="battery_optimization_notification_text">Di ponsel ini, penghemat baterai dapat menghentikan SandFly setelah layar mati, sehingga tidak ada ucapan hingga SandFly dimulai ulang. Ketuk untuk membuka pengoptimalan baterai, pilih Semua aplikasi, cari SandFly, lalu pilih Jangan optimalkan.</string>
     <string name="title_pref_mute_speech_while_recording">Senyap saat merekam</string>
-    <string name="summary_pref_mute_speech_while_recording">Saat aplikasi merekam tanpa headphone yang terhubung, SandFly hanya mengucapkan respons terhadap gerakan, tombol, dan pengetikan Anda, dan tidak mengucapkan hal lain seperti notifikasi, agar tidak ikut terekam.</string>
+    <string name="summary_pref_mute_speech_while_recording">Saat aplikasi merekam tanpa headphone yang terhubung, SandFly hanya berbicara dan memutar suara sebagai respons terhadap gerakan, tombol, dan pengetikan Anda. Hal lain seperti notifikasi tidak dibunyikan, agar tidak ikut terekam.</string>
     <string name="title_pref_switch_languages">Ganti bahasa secara otomatis</string>
     <string name="title_pref_switch_dialects">Ganti dialek secara otomatis</string>
     <string name="category_collapsed">Diciutkan</string>
@@ -1574,6 +1580,7 @@
     <string name="summary_pref_speaker_devices_none">Tidak ada</string>
     <string name="summary_pref_speaker_devices_no_devices">Belum ada perangkat Bluetooth atau kabel yang terhubung</string>
     <string name="pref_reduce_window_delay_summary">SandFly membacakan layar baru lebih cepat saat animasi nonaktif. Setelan ini menonaktifkan animasi untuk seluruh ponsel.</string>
+    <string name="title_pref_raise_brightness_while_off">Naikkan kecerahan saat SandFly nonaktif atau dijeda</string>
     <string name="dialog_message_detailed_ai_description">Gambar yang dipilih dikirim ke Gemini API Google untuk dideskripsikan. Jika AI di perangkat diaktifkan, gambar dideskripsikan di ponsel ini dan tidak dikirim.\n\nDengan kunci API gratis, Google dapat menyimpan data yang diterima, menggunakannya untuk meningkatkan produk Google, dan meminta manusia meninjaunya. AI generatif masih eksperimental, jadi akan membuat kesalahan. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> berlaku.</string>
     <string name="dialog_message_detailed_ai_promotion">Deskripsi gambar mendetail dibuat dengan AI generatif. Gambar yang dipilih dikirim ke Gemini API Google untuk dideskripsikan. Jika AI di perangkat diaktifkan, gambar dideskripsikan di ponsel ini dan tidak dikirim.\n\nDengan kunci API gratis, Google dapat menyimpan data yang diterima, menggunakannya untuk meningkatkan produk Google, dan meminta manusia meninjaunya. AI generatif masih eksperimental, jadi akan membuat kesalahan. Anda dapat menonaktifkan deskripsi gambar mendetail kapan saja di Setelan SandFly.\n\n<xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> berlaku.</string>
     <string name="dialog_message_screen_overview_promotion">Screenshot layar dikirim ke Gemini API Google untuk dideskripsikan, yang memerlukan waktu beberapa detik. Jika AI di perangkat diaktifkan, screenshot dideskripsikan di ponsel ini dan tidak dikirim.\n\nDengan kunci API gratis, Google dapat menyimpan data yang diterima, menggunakannya untuk meningkatkan produk Google, dan meminta manusia meninjaunya. AI generatif masih eksperimental, jadi akan membuat kesalahan. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> berlaku.</string>
@@ -1722,6 +1729,8 @@
     <string name="summary_pref_volume_keys_adjust_sliders">Saat penggeser memiliki fokus, tombol naikkan dan turunkan volume mengubah nilainya, bukan volume</string>
     <string name="title_pref_volume_keys_move_cursor">Tombol volume menggerakkan kursor</string>
     <string name="summary_pref_volume_keys_move_cursor">Saat kolom teks memiliki fokus, tombol naikkan volume memindahkan kursor satu karakter ke belakang dan tombol turunkan volume memindahkannya satu karakter ke depan</string>
+    <string name="title_pref_volume_keys_text_navigation">Tombol volume menelusuri teks</string>
+    <string name="summary_pref_volume_keys_text_navigation">Saat kontrol pembacaan adalah Karakter, Kata, Baris, Kalimat, atau Paragraf, tombol naikkan volume berpindah ke bagian sebelumnya dan tombol turunkan volume ke bagian berikutnya</string>
     <string name="title_pref_volume_up_double_press">Tekan dua kali tombol naikkan volume</string>
     <string name="title_pref_volume_up_triple_press">Tekan tiga kali tombol naikkan volume</string>
     <string name="title_pref_volume_up_long_press">Tekan lama tombol naikkan volume</string>
@@ -1965,6 +1974,9 @@
     <string name="title_pref_braille_dictionary">Kamus braille</string>
     <string name="braille_dictionary_not_shown"><xliff:g id="text" example="#">%1$s</xliff:g> tidak ditampilkan</string>
     <string name="title_pref_announce_full_charge">Umumkan saat baterai penuh</string>
+    <string name="title_pref_announce_charging">Umumkan saat pengisian daya dimulai atau berhenti</string>
+    <string name="title_pref_announce_drag_and_drop">Umumkan tarik lalu lepas</string>
+    <string name="title_pref_dialog_sounds_replace_window_sound">Suara dialog dan pop-up menggantikan Perubahan jendela</string>
     <string name="battery_fully_charged">Baterai terisi penuh</string>
     <string name="speech_control_locked_app"><xliff:g id="app" example="Tasker">%1$s</xliff:g> saat perangkat terkunci</string>
     <string name="speech_control_ask_locked_title">Izinkan <xliff:g id="app" example="Tasker">%1$s</xliff:g> berbicara melalui SandFly saat perangkat terkunci?</string>
@@ -2024,6 +2036,8 @@
     <string name="whisper_custom_model_replace">Pilih file lain</string>
     <string name="whisper_custom_model_not_whisper">Bukan file model whisper.cpp</string>
     <string name="whisper_custom_model_copying">Menyalin</string>
+    <string name="gigaam_custom_model_choose">Pilih file model GigaAM v3 atau v4 dalam format GGUF</string>
+    <string name="gigaam_custom_model_not_gigaam">Bukan file model GigaAM v3 atau v4 dalam format GGUF</string>
     <string name="gesture_profile_default_command">Default: <xliff:g id="command" example="Scroll back">%1$s</xliff:g></string>
     <string name="title_pref_symbol_dictionary">Kamus simbol</string>
     <string name="symbol_dictionary_find">Simbol</string>
@@ -2164,6 +2178,7 @@
     </string-array>
     <string name="title_pref_volume_change_tone_during_media">Bisukan nada saat media diputar</string>
     <string name="title_pref_volume_change_speech_during_media">Bisukan ucapan saat media diputar</string>
+    <string name="title_pref_volume_change_speech_locked">Ucapkan perubahan volume saat layar terkunci</string>
     <string name="title_pref_volume_change_interrupts_speech">Hentikan ucapan untuk mengumumkan volume</string>
     <string name="title_pref_volume_keys_speech_volume_while_speaking">Tombol volume mengubah volume ucapan saat SandFly berbicara</string>
     <string name="title_pref_double_tap_moves_cursor">Ketuk dua kali memindahkan kursor ke awal atau akhir</string>
@@ -2282,6 +2297,7 @@
     <string name="value_sound_or_speech_sound">Putar suara</string>
     <string name="value_sound_or_speech_speech">Ucapkan</string>
     <string name="value_sound_or_speech_off">Nonaktif</string>
+    <string name="value_sound_or_speech_sound_and_speech">Putar suara dan ucapkan</string>
     <string-array name="pref_vibration_type_entries">
         <item>@string/vibration_type_effects</item>
         <item>@string/vibration_type_pulses</item>
@@ -2306,6 +2322,32 @@
     <string name="shortcut_braille_find_next_text">Temukan teks berikutnya</string>
     <string name="shortcut_braille_find_previous_text">Temukan teks sebelumnya</string>
     <string name="braille_find_prompt">Ketik teks yang ingin dicari</string>
+    <string name="shortcut_title_keyboard_keys">Tombol keyboard</string>
+    <string name="shortcut_press_key_tab">Tekan Tab</string>
+    <string name="shortcut_press_key_shift_tab">Tekan Shift+Tab</string>
+    <string name="shortcut_press_key_escape">Tekan Escape</string>
+    <string name="shortcut_press_key_enter">Tekan Enter</string>
+    <string name="shortcut_press_key_up">Tekan Panah Atas</string>
+    <string name="shortcut_press_key_down">Tekan Panah Bawah</string>
+    <string name="shortcut_press_key_left">Tekan Panah Kiri</string>
+    <string name="shortcut_press_key_right">Tekan Panah Kanan</string>
+    <string name="shortcut_press_key_home">Tekan Home</string>
+    <string name="shortcut_press_key_end">Tekan End</string>
+    <string name="shortcut_press_key_page_up">Tekan Page Up</string>
+    <string name="shortcut_press_key_page_down">Tekan Page Down</string>
+    <string name="shortcut_press_key_function">Tekan F%1$d</string>
+    <string name="shortcut_press_key_forward_delete">Tekan Delete</string>
+    <string name="shortcut_key_modifier_control">Control untuk tombol berikutnya</string>
+    <string name="shortcut_key_modifier_alt">Alt untuk tombol berikutnya</string>
+    <string name="shortcut_key_modifier_shift">Shift untuk tombol berikutnya</string>
+    <string name="key_modifier_control">Control</string>
+    <string name="key_modifier_alt">Alt</string>
+    <string name="key_modifier_shift">Shift</string>
+    <string name="template_key_modifier_off"><xliff:g id="key" example="Control">%1$s</xliff:g> nonaktif</string>
+    <string name="keyboard_keys_need_shizuku">Tombol keyboard di luar kolom teks memerlukan Shizuku</string>
+    <string name="shortcut_toggle_braille_speech">Aktifkan atau nonaktifkan tampilan ucapan di penampil braille</string>
+    <string name="braille_display_shows_speech">Penampil braille menampilkan ucapan</string>
+    <string name="braille_display_shows_focus">Penampil braille menampilkan item yang difokuskan</string>
     <string name="braille_find_wrapped">Kembali ke awal</string>
     <string name="braille_commands_closed">Perintah braille ditutup</string>
     <string name="braille_command_none">Tidak ada perintah untuk <xliff:g id="cell" example="dots 2 3 6">%1$s</xliff:g></string>
@@ -2341,6 +2383,7 @@
     <string name="no_cancel_button">Tidak ada tindakan sekunder</string>
     <string name="title_button_command_words">Label tombol</string>
     <string name="shortcut_character_count">Jumlah karakter</string>
+    <string name="shortcut_character_count_of_focused_item">Jumlah karakter item yang difokuskan</string>
     <string name="character_count_template"><xliff:g id="characters" example="12 characters">%1$s</xliff:g>, <xliff:g id="words" example="3 words">%2$s</xliff:g></string>
     <string name="shortcut_read_text_field">Baca kolom teks</string>
     <string name="text_field_empty">Kosong</string>
@@ -2349,6 +2392,9 @@
     </plurals>
     <plurals name="character_count_words">
         <item quantity="other"><xliff:g id="count" example="3">%d</xliff:g> kata</item>
+    </plurals>
+    <plurals name="character_count_selected">
+        <item quantity="other"><xliff:g id="count" example="5">%d</xliff:g> dipilih</item>
     </plurals>
     <string name="title_continuous_copy">Salin berkelanjutan</string>
     <string name="continuous_copy_save">Simpan</string>
@@ -2767,6 +2813,9 @@
     <string name="update_download_progress_time">%1$d%%, tersisa %2$s</string>
     <string name="title_share_focused_image">Bagikan gambar item yang difokuskan</string>
     <string name="title_share_screenshot">Bagikan screenshot</string>
+    <string name="title_save_focused_image">Simpan screenshot item yang difokuskan</string>
+    <string name="screenshot_saved">Screenshot disimpan</string>
+    <string name="screenshot_secure_window">Aplikasi ini memblokir screenshot</string>
     <string name="share_image_failed">Screenshot gagal</string>
     <string name="title_pref_speech_equalizer_bands">Equalizer</string>
     <string name="title_pref_speech_effect_bass_compression">Kompresi bass</string>
@@ -2848,6 +2897,7 @@
     <string name="shortcut_title_system_tiles">Ubin sistem</string>
     <string name="app_shortcut_needs_shizuku">Pintasan aplikasi memerlukan Shizuku yang dijalankan melalui adb atau debugging nirkabel</string>
     <string name="accessibility_shortcut_needs_shizuku">%1$s memerlukan Shizuku yang dijalankan melalui adb atau debugging nirkabel</string>
+    <string name="shizuku_service_not_started">Shizuku tidak dapat memulai layanan SandFly</string>
     <string name="deprecated_api_title"><xliff:g id="app" example="Example Game">%1$s</xliff:g> menggunakan nama API SandFly yang tidak digunakan lagi</string>
     <string name="deprecated_api_replace">Ganti <xliff:g id="deprecated_name" example="fyi.quin.backtalk.action.SPEAK">%1$s</xliff:g> dengan <xliff:g id="name" example="io.github.aaron_gh.sandfly.action.SPEAK">%2$s</xliff:g>.</string>
     <string name="title_pref_text_recognition_script">Aksara pengenalan teks</string>
@@ -3037,6 +3087,7 @@
     <string name="value_double_tap_and_hold_command">Perintah yang ditetapkan</string>
     <string name="title_pref_android_gesture_navigation">Gunakan gerakan navigasi Android</string>
     <string name="summary_pref_android_gesture_navigation">Meneruskan geseran dari tepi bawah, kiri, dan kanan ke Android. Menonaktifkan gerakan tepi dan sudut.</string>
+    <string name="title_pref_mirror_gestures_rtl">Cerminkan gerakan dalam bahasa yang ditulis dari kanan ke kiri</string>
     <string name="title_pref_speech_equalizer_output">Output</string>
     <string name="speech_equalizer_output_all">Semua output</string>
     <string name="speech_equalizer_output_speaker">Speaker ponsel</string>
@@ -3070,6 +3121,8 @@
   <string name="speech_dictionary_now_on">Kamus ucapan aktif</string>
   <string name="title_pref_selector_per_app">Ingat kontrol pembacaan di setiap aplikasi</string>
   <string name="title_pref_speech_dictionary_on">Gunakan kamus ucapan</string>
+    <string name="title_pref_speech_dictionary_arabic_forms">Abaikan diakritik dan bentuk huruf Arab</string>
+    <string name="summary_pref_speech_dictionary_arabic_forms">أ, إ, آ dan ٱ cocok dengan ا; ى cocok dengan ي</string>
   <string name="shortcut_zoom_in">Perbesar</string>
   <string name="shortcut_zoom_out">Perkecil</string>
   <string name="title_pref_caller_voice">Suara pengumuman penelepon</string>
@@ -4203,6 +4256,23 @@
     <string name="nvda_remote_privacy">Server relai dapat membaca ucapan, tombol, dan teks papan klip yang diteruskannya.</string>
     <string name="shortcut_nvda_remote_connect">Hubungkan atau putuskan NVDA Remote</string>
     <string name="shortcut_nvda_remote_switch">Alihkan input NVDA Remote antara ponsel dan komputer</string>
+    <string name="shortcut_nvda_remote_gesture_keys">Aktifkan atau nonaktifkan tombol gerakan NVDA Remote</string>
+    <string name="nvda_remote_gesture_keys_on">Tombol gerakan aktif</string>
+    <string name="nvda_remote_gesture_keys_off">Tombol gerakan nonaktif</string>
+    <string name="nvda_remote_gesture_keys_no_gesture">Tetapkan dahulu gerakan untuk perintah Aktifkan atau nonaktifkan tombol gerakan NVDA Remote</string>
+    <string name="title_pref_nvda_remote_use_gesture_keys">Gunakan tombol gerakan</string>
+    <string name="title_pref_nvda_remote_gesture_keys">Tombol gerakan</string>
+    <string name="title_pref_reset_nvda_remote_gesture_keys">Reset tombol gerakan</string>
+    <string name="nvda_remote_gesture_keys_reset_confirm">Reset tombol gerakan ke tombol default?</string>
+    <string name="nvda_remote_gesture_key_modifiers">Tombol pengubah</string>
+    <string name="nvda_remote_key_applications">Applications</string>
+    <string name="title_pref_nvda_remote_profiles">Profil koneksi</string>
+    <string name="title_pref_add_nvda_remote_profile">Tambahkan profil koneksi</string>
+    <string name="nvda_remote_profile_new_name">Profil koneksi <xliff:g id="number" example="2">%1$d</xliff:g></string>
+    <string name="nvda_remote_profile_name_taken">Sudah ada profil koneksi bernama <xliff:g id="name" example="Office">%1$s</xliff:g></string>
+    <string name="shortcut_nvda_remote_connect_link">Hubungkan dengan tautan NVDA Remote</string>
+    <string name="nvda_remote_no_link">Tidak ada tautan NVDA Remote di item yang difokuskan atau di papan klip</string>
+    <string name="nvda_remote_allow_control">Izinkan <xliff:g id="host" example="nvdaremote.com">%1$s</xliff:g> mengontrol ponsel ini?</string>
   <string name="title_pref_number_voice">Suara angka</string>
   <string name="title_pref_save_descriptions">Simpan deskripsi</string>
   <string name="title_pref_delete_saved_descriptions">Hapus deskripsi tersimpan</string>
@@ -4225,6 +4295,10 @@
       <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> entri</item>
       <item quantity="other"><xliff:g id="count" example="12">%d</xliff:g> entri</item>
   </plurals>
+    <plurals name="speech_dictionary_delete_entries">
+        <item quantity="other">Hapus <xliff:g id="count" example="12">%1$d</xliff:g> entri <xliff:g id="app" example="WhatsApp">%2$s</xliff:g>?</item>
+    </plurals>
+    <string name="dialog_label_value"><xliff:g id="name" example="App">%1$s</xliff:g>: <xliff:g id="value" example="WhatsApp">%2$s</xliff:g></string>
   <string name="sandfly_service_intro">SandFly memberikan respons lisan sehingga Anda dapat menggunakan perangkat tanpa melihat layar. SandFly dapat berguna bagi orang yang kesulitan melihat layar atau orang yang mengalami gangguan penglihatan.</string>
     <string name="speech_dictionary_entry_exists">Teks ini sudah memiliki entri</string>
 </resources>

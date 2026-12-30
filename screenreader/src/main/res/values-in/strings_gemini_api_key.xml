@@ -4,6 +4,7 @@
     <string name="summary_pref_gemini_api_key_built_in">Menggunakan kunci bawaan aplikasi ini</string>
     <string name="gemini_api_key_dialog_message">Dapatkan kunci API gratis dari Google AI Studio di aistudio.google.com/apikey, lalu tempel di sini. Untuk menghapus kunci, kosongkan kolom lalu simpan.\n\nGambar dan layar yang Anda minta dideskripsikan dikirim ke Google. Pada paket gratis, Google dapat menggunakannya untuk meningkatkan produknya.</string>
     <string name="gemini_api_key_hint">Kunci API</string>
+    <string name="gemini_api_key_hint_numbered">Kunci API <xliff:g id="number" example="1">%1$d</xliff:g></string>
     <string name="gemini_api_key_save">Simpan</string>
     <string name="gemini_api_key_get">Dapatkan kunci</string>
     <string name="title_pref_gemini_model">Model Gemini</string>
@@ -47,6 +48,9 @@
     <string name="ai_provider_address_message">Alamat layanan dengan API obrolan dan masukan gambar yang kompatibel dengan OpenAI, seperti https://example.com/v1.</string>
     <string name="ai_provider_not_set">Tidak disetel</string>
     <string name="ai_provider_set">Disetel</string>
+    <plurals name="ai_provider_keys_set">
+        <item quantity="other"><xliff:g id="count" example="3">%1$d</xliff:g> kunci disetel</item>
+    </plurals>
     <string name="title_pref_gemini_api_key_of">Kunci API <xliff:g id="service" example="Claude">%1$s</xliff:g></string>
     <string name="title_pref_gemini_model_of">Model <xliff:g id="service" example="Claude">%1$s</xliff:g></string>
     <string name="ai_provider_choose_model">Tidak dipilih</string>

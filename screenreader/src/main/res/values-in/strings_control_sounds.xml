@@ -12,6 +12,7 @@
     <string name="individual_sound_control_edit_text">Suara kontrol: kolom teks</string>
     <string name="individual_sound_control_combo_box">Suara kontrol: daftar drop-down</string>
     <string name="individual_sound_control_slider">Suara kontrol: penggeser</string>
+    <string name="individual_sound_control_progress_bar">Suara kontrol: bilah kemajuan</string>
     <string name="individual_sound_control_link">Suara kontrol: tautan</string>
     <string name="individual_sound_control_image">Suara kontrol: gambar</string>
     <string name="individual_sound_control_clock">Suara kontrol: jam</string>

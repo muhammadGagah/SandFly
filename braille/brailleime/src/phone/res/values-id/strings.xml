@@ -267,9 +267,14 @@
   </plurals>
   <string name="title_pref_one_dot_at_a_time">Bentuk sel satu titik demi satu titik</string>
   <string name="title_pref_overlapping_chords">Pisahkan kombinasi titik yang tumpang tindih</string>
+    <string name="title_pref_dot_hold_delay">Penundaan tahan titik</string>
+    <string name="value_dot_hold_delay_system">Default sistem (<xliff:g id="milliseconds" example="400">%1$s</xliff:g> milidetik)</string>
+    <string name="value_dot_hold_delay_ms"><xliff:g id="milliseconds" example="300">%1$s</xliff:g> milidetik</string>
   <string name="one_handed_gestures_title">Gerakan satu tangan</string>
   <string name="title_pref_braille_word_suggestions">Saran kata</string>
   <string name="title_pref_braille_next_word_suggestions">Prediksi kata berikutnya</string>
+    <string name="title_pref_braille_expand_abbreviations">Perluas singkatan</string>
+    <string name="title_pref_braille_abbreviations">Singkatan</string>
   <string name="title_pref_ignored_edges">Tepi yang diabaikan</string>
   <string name="title_pref_ignored_edge_top">Tepi atas</string>
   <string name="title_pref_ignored_edge_bottom">Tepi bawah</string>

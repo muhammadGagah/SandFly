@@ -66,6 +66,18 @@
     <string name="individual_sound_screen_hidden">Layar disembunyikan</string>
     <string name="individual_sound_screen_shown">Layar ditampilkan</string>
     <string name="individual_sound_full_charge">Baterai penuh</string>
+    <string name="individual_sound_password_field">Kolom sandi</string>
+    <string name="individual_sound_required_field">Kolom wajib</string>
+    <string name="individual_sound_progress_changed">Progres berubah</string>
+    <string name="individual_sound_drag_started">Tarik dimulai</string>
+    <string name="individual_sound_drag_dropped">Item yang ditarik dilepas</string>
+    <string name="individual_sound_drag_cancelled">Tarik dibatalkan</string>
+    <string name="individual_sound_notification_removed">Notifikasi ditutup</string>
+    <string name="individual_sound_notifications_cleared">Semua notifikasi dihapus</string>
+    <string name="individual_sound_charging_started">Pengisian daya dimulai</string>
+    <string name="individual_sound_charging_stopped">Pengisian daya berhenti</string>
+    <string name="individual_sound_battery_low">Baterai lemah</string>
+    <string name="individual_sound_quick_tasks_ended">Tugas Cepat berakhir</string>
     <string name="individual_sound_emoji">Emoji</string>
   <string name="individual_sound_unlock">Buka kunci</string>
 </resources>
